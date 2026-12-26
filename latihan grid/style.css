@@ -1,0 +1,10 @@
+/*==== Slide 4-5: Selektor ===*/
+p { color: black; }
+.kartu-selektor { padding: 16px; background-color: #eee; }
+#judul { color: blue; }
+* { box-sizing: border-box; }
+h1, h2 { margin: 0 0 12px 0; }
+nav { background-color: navy; padding: 10px; }
+nav a { color: white; margin-right: 16px; }
+a:hover { color: orange; }
+section nav a {text-decoration: none;}
